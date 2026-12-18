@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: Arial, sans-serif; background: #f2f5fa;
+  color: #1d2939;
+}
+header {
+  text-align: center; padding: 28px 15px; background: #183b66; color: white;
+}
+header h1 { margin: 0 0 8px; }
+header p { margin: 0; }
+main { max-width: 900px; margin: 25px auto; padding: 0 15px; }
+.card {
+  background: white; padding: 22px; margin-bottom: 22px;
+  border-radius: 12px; box-shadow: 0 3px 14px #00000012;
+}
+label { display: block; font-weight: bold; margin: 12px 0 6px; }
+select, input {
+  width: 100%; padding: 11px; border: 1px solid #cbd5e1;
+  border-radius: 7px; margin-top: 6px; font-size: 15px;
+}
+.inputs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 15px; }
+button {
+  background: #2163ad; color: white; border: 0; padding: 12px 18px;
+  border-radius: 7px; cursor: pointer; margin-top: 16px; font-weight: bold;
+}
+button:hover { background: #174b86; }
+button.secondary { background: #64748b; margin-left: 6px; }
+.result {
+  margin-top: 16px; padding: 14px; background: #edf5ff;
+  border-radius: 7px; min-height: 48px;
+}
+.grid {
+  display: grid; grid-template-columns: repeat(4, 55px); gap: 6px;
+  margin: 18px 0;
+}
+.cell {
+  width: 55px; height: 55px; display: grid; place-items: center;
+  background: #e5eaf1; border-radius: 7px; font-weight: bold;
+}
+.cell.agent { background: #8cc7ff; }
+.cell.goal { background: #8de0a5; }
+footer { text-align: center; color: #667085; padding: 20px; }
+@media (max-width: 520px) {
+  .inputs { grid-template-columns: 1fr; }
+}
